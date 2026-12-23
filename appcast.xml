@@ -3,6 +3,20 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.10.1</title>
+            <pubDate>Wed, 23 Dec 2026 21:18:23 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.10.1</sparkle:version>
+            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **3D view** (M): the camera, what it sees, its path and the clips in 3D, from above or from the side, with the picture in a corner. Drag the camera to place it, its arrow to turn it, and clips to move them. Click a keyframe on the path to go there.
+- Fixed: the scroll bar of the settings could cover the keyframe buttons, so clicks missed them.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.1/OffCut-0.10.1.dmg" length="11247339" type="application/octet-stream" sparkle:edSignature="CCtugoSbQ3ACJX1aKeYIKT9HLOYCFD4EPoWUmqQHebbDvfT7vVwT+A+AMLtKP6YDXJCj6dB/wtlBqT4RD7JpAw=="/>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Wed, 23 Dec 2026 17:50:37 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -39,20 +53,6 @@
 - Fixed: macOS could ask for the keychain on every Pixabay search. A key is now read once each time OffCut is opened.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.9.0/OffCut-0.9.0.dmg" length="11164027" type="application/octet-stream" sparkle:edSignature="mVt45K97TmJmLeUSCnL1Dj0TI3nzs2wlpyP/EyYSrEDX9jYLgwM9YD31DDXLrieV4HmYcCmeFFNapxuJn8/JCg=="/>
-        </item>
-        <item>
-            <title>0.8.3</title>
-            <pubDate>Wed, 23 Dec 2026 14:41:58 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.8.3</sparkle:version>
-            <sparkle:shortVersionString>0.8.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- Fixed: searches with a Jamendo key found almost nothing. OffCut asked only for songs confirmed to be outside YouTube's Content ID, and very few have that mark. Now every song with a suitable licence is shown, the confirmed ones first and marked No Content ID.
-- When Jamendo has nothing for a search, OffCut tries Openverse by itself.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.3/OffCut-0.8.3.dmg" length="11009752" type="application/octet-stream" sparkle:edSignature="hpFjq93b2qyb6fn7W/EVlezYl2o5Gd62mGYDTpJaM8pMpwy5fdG+WPn1dwjciTZw+K3HFDt4GgmQnOBX99ZrDw=="/>
         </item>
     </channel>
 </rss>

@@ -2,6 +2,11 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.10.1 beta, 2026-12-23
+
+- **3D view** (M): the camera, what it sees, its path and the clips in 3D, from above or from the side, with the picture in a corner. Drag the camera to place it, its arrow to turn it, and clips to move them. Click a keyframe on the path to go there.
+- Fixed: the scroll bar of the settings could cover the keyframe buttons, so clicks missed them.
+
 ## 0.10.0 beta, 2026-12-23
 
 - **3D camera** (C): a camera on the timeline that moves past your clips. Drag the picture to move it, Shift-drag to orbit, scroll to go closer. Its place, orbit, turn, zoom, focus and shake can all have keyframes.
