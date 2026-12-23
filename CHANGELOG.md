@@ -2,6 +2,11 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.8.3 beta, 2026-12-23
+
+- Fixed: searches with a Jamendo key found almost nothing. OffCut asked only for songs confirmed to be outside YouTube's Content ID, and very few have that mark. Now every song with a suitable licence is shown, the confirmed ones first and marked No Content ID.
+- When Jamendo has nothing for a search, OffCut tries Openverse by itself.
+
 ## 0.8.2 beta, 2026-12-23
 
 - Fixed: text from other apps could not be pasted into OffCut, such as keys in Settings. The key fields also have a Paste button now.
