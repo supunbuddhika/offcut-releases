@@ -3,6 +3,25 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.9.0</title>
+            <pubDate>Wed, 23 Dec 2026 15:25:39 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.9.0</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **Shapes**: a new shelf with rectangles, circles, polygons, stars, hearts, speech bubbles, frames, lines and arrows. Drag on the picture to draw one, or click to place it. Shortcuts: U for a rectangle, O for a circle.
+- **Pen** (D): click for corners, press and drag for curves. Click the first point to close the path, or press Return to leave it open.
+- **Change points**: double-click a path to move, add, bend or remove its points. Any shape can be turned into a path.
+- **Animation**: size, roundness, line thickness and the drawn part of a line can all have keyframes. So can the path itself, which then changes from one form to the next.
+- **Draw itself**: a line appears as if someone were drawing it, arrowhead first.
+- Fills can fade between two colours, and lines can be dashed or dotted.
+- Fixed: macOS could ask for the keychain on every Pixabay search. A key is now read once each time OffCut is opened.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.9.0/OffCut-0.9.0.dmg" length="11164027" type="application/octet-stream" sparkle:edSignature="mVt45K97TmJmLeUSCnL1Dj0TI3nzs2wlpyP/EyYSrEDX9jYLgwM9YD31DDXLrieV4HmYcCmeFFNapxuJn8/JCg=="/>
+        </item>
+        <item>
             <title>0.8.3</title>
             <pubDate>Wed, 23 Dec 2026 14:41:58 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -31,19 +50,6 @@
 - Settings: labels are on a line of their own, above what they are for.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.2/OffCut-0.8.2.dmg" length="11003906" type="application/octet-stream" sparkle:edSignature="SvJFzpEUfascR1AgN6ZrVnUI2BB9MCumUcMtdti1vZZ/sBd+LUoPeVBlhMhPvicMYpmgevowy7zph4DbQ3CmAw=="/>
-        </item>
-        <item>
-            <title>0.8.1</title>
-            <pubDate>Wed, 23 Dec 2026 14:11:25 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.8.1</sparkle:version>
-            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- The start screen is made of Liquid Glass: the window, buttons, project cards and the bar at the bottom. The editor stays solid, so colours look right.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.1/OffCut-0.8.1.dmg" length="10547851" type="application/octet-stream" sparkle:edSignature="d3lRPNjEcAdJopB3ErfG04CAoAAaRa1rFa7BMwVPKG0q6ZZYH/yhfcyHUphCPqeUL7VoJJ7EVIwN6qL2gY8AAA=="/>
         </item>
     </channel>
 </rss>

@@ -2,6 +2,16 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.9.0 beta, 2026-12-23
+
+- **Shapes**: a new shelf with rectangles, circles, polygons, stars, hearts, speech bubbles, frames, lines and arrows. Drag on the picture to draw one, or click to place it. Shortcuts: U for a rectangle, O for a circle.
+- **Pen** (D): click for corners, press and drag for curves. Click the first point to close the path, or press Return to leave it open.
+- **Change points**: double-click a path to move, add, bend or remove its points. Any shape can be turned into a path.
+- **Animation**: size, roundness, line thickness and the drawn part of a line can all have keyframes. So can the path itself, which then changes from one form to the next.
+- **Draw itself**: a line appears as if someone were drawing it, arrowhead first.
+- Fills can fade between two colours, and lines can be dashed or dotted.
+- Fixed: macOS could ask for the keychain on every Pixabay search. A key is now read once each time OffCut is opened.
+
 ## 0.8.3 beta, 2026-12-23
 
 - Fixed: searches with a Jamendo key found almost nothing. OffCut asked only for songs confirmed to be outside YouTube's Content ID, and very few have that mark. Now every song with a suitable licence is shown, the confirmed ones first and marked No Content ID.
