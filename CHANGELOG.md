@@ -2,6 +2,13 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.8.2 beta, 2026-12-23
+
+- Fixed: text from other apps could not be pasted into OffCut, such as keys in Settings. The key fields also have a Paste button now.
+- Fixed: Copy credits said it had copied, but nothing reached the clipboard.
+- Fixed: Cmd+V did not paste clips on the timeline.
+- Settings: labels are on a line of their own, above what they are for.
+
 ## 0.8.1 beta, 2026-12-23
 
 - The start screen is made of Liquid Glass: the window, buttons, project cards and the bar at the bottom. The editor stays solid, so colours look right.

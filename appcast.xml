@@ -3,6 +3,22 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.8.2</title>
+            <pubDate>Wed, 23 Dec 2026 14:26:34 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.8.2</sparkle:version>
+            <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- Fixed: text from other apps could not be pasted into OffCut, such as keys in Settings. The key fields also have a Paste button now.
+- Fixed: Copy credits said it had copied, but nothing reached the clipboard.
+- Fixed: Cmd+V did not paste clips on the timeline.
+- Settings: labels are on a line of their own, above what they are for.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.2/OffCut-0.8.2.dmg" length="11003906" type="application/octet-stream" sparkle:edSignature="SvJFzpEUfascR1AgN6ZrVnUI2BB9MCumUcMtdti1vZZ/sBd+LUoPeVBlhMhPvicMYpmgevowy7zph4DbQ3CmAw=="/>
+        </item>
+        <item>
             <title>0.8.1</title>
             <pubDate>Wed, 23 Dec 2026 14:11:25 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -32,19 +48,6 @@
 - The start screen lets the desktop shine through a little.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.0/OffCut-0.8.0.dmg" length="10538709" type="application/octet-stream" sparkle:edSignature="Ufo6xbx1rNVWBVzfz3j4v5pJ3VN05/6zqyeud2rIFvRjylNFredhPYCOwtlzZBpq5fl8bimUAidxkOoVPk4iDg=="/>
-        </item>
-        <item>
-            <title>0.7.1</title>
-            <pubDate>Wed, 23 Dec 2026 11:55:51 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.7.1</sparkle:version>
-            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- Fixed: the Dock showed another icon while OffCut was open.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.7.1/OffCut-0.7.1.dmg" length="10377199" type="application/octet-stream" sparkle:edSignature="bNtYt5Hm3Y0VtY84bgaLImNtNJjpzMaT8XpRvEnFrksVT9fgjBB9DPW6tYuMHK5NNDaWUiLwxn+8g8GtLWkKAA=="/>
         </item>
     </channel>
 </rss>
