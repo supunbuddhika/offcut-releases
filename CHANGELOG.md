@@ -2,6 +2,10 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.8.1 beta, 2026-12-23
+
+- The start screen is made of Liquid Glass: the window, buttons, project cards and the bar at the bottom. The editor stays solid, so colours look right.
+
 ## 0.8.0 beta, 2026-12-23
 
 - **Music**: search free songs, listen first, and add them with one click. Works without an account for about 10 new searches a day; a free Jamendo key removes that limit and leaves out songs that YouTube claims.

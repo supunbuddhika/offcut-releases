@@ -3,6 +3,19 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Wed, 23 Dec 2026 14:11:25 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.8.1</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- The start screen is made of Liquid Glass: the window, buttons, project cards and the bar at the bottom. The editor stays solid, so colours look right.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.1/OffCut-0.8.1.dmg" length="10547851" type="application/octet-stream" sparkle:edSignature="d3lRPNjEcAdJopB3ErfG04CAoAAaRa1rFa7BMwVPKG0q6ZZYH/yhfcyHUphCPqeUL7VoJJ7EVIwN6qL2gY8AAA=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Wed, 23 Dec 2026 13:57:21 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -32,24 +45,6 @@
 - Fixed: the Dock showed another icon while OffCut was open.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.7.1/OffCut-0.7.1.dmg" length="10377199" type="application/octet-stream" sparkle:edSignature="bNtYt5Hm3Y0VtY84bgaLImNtNJjpzMaT8XpRvEnFrksVT9fgjBB9DPW6tYuMHK5NNDaWUiLwxn+8g8GtLWkKAA=="/>
-        </item>
-        <item>
-            <title>0.7.0</title>
-            <pubDate>Wed, 23 Dec 2026 11:04:33 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.7.0</sparkle:version>
-            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-The first version called OffCut, with an icon and an installer.
-
-- **Start screen** with a New project button and your recent projects, each with a picture, its length and its age.
-- **Rename projects or move them to the Trash** from the start screen. Your videos and photos are left alone.
-- **Updates**: OffCut looks for new versions and installs them when you agree. You choose whether to get betas.
-- **House button** in the top bar, which goes back to the start screen (Shift+Cmd+H).
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.7.0/OffCut-0.7.0.dmg" length="10376187" type="application/octet-stream" sparkle:edSignature="Qr9qEmc5UoeDB/aYvg6P1FvmXmP3Tc2MdH3tzyNmRm4apH0Pc7Ta76CNvfqaf/ALWGQkBOkq4wj6lkZkSo0fDA=="/>
         </item>
     </channel>
 </rss>
