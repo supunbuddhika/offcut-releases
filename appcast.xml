@@ -3,6 +3,19 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Wed, 23 Dec 2026 11:55:51 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.7.1</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- Fixed: the Dock showed another icon while OffCut was open.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.7.1/OffCut-0.7.1.dmg" length="10377199" type="application/octet-stream" sparkle:edSignature="bNtYt5Hm3Y0VtY84bgaLImNtNJjpzMaT8XpRvEnFrksVT9fgjBB9DPW6tYuMHK5NNDaWUiLwxn+8g8GtLWkKAA=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Wed, 23 Dec 2026 11:04:33 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>

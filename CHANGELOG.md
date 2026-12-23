@@ -2,6 +2,10 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.7.1 beta, 2026-12-23
+
+- Fixed: the Dock showed another icon while OffCut was open.
+
 ## 0.7.0 beta, 2026-12-23
 
 The first version called OffCut, with an icon and an installer.
