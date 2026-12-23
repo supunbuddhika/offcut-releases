@@ -1,0 +1,31 @@
+# Changelog
+
+What changed in each version of OffCut. Versions before 1.0 are betas.
+
+## 0.7.0 beta, 2026-12-23
+
+The first version called OffCut, with an icon and an installer.
+
+- **Start screen** with a New project button and your recent projects, each with a picture, its length and its age.
+- **Rename projects or move them to the Trash** from the start screen. Your videos and photos are left alone.
+- **Updates**: OffCut looks for new versions and installs them when you agree. You choose whether to get betas.
+- **House button** in the top bar, which goes back to the start screen (Shift+Cmd+H).
+
+## 0.6.0, 2026-12-23
+
+- **Split vocals and music**: remove the singing, keep only the vocals, or set the level of vocals, drums, bass and other instruments.
+
+## 0.5.0, 2026-12-23
+
+- **Several fonts in one text**: select words to give them their own font, size, colour, bold or italic.
+- 34 text styles and 36 caption styles, with glow, colour fades and a box behind the spoken word.
+- Tracking, line height, alignment and capitals, for titles and captions.
+- A font list you can search, which shows every font in its own letters.
+- The left bar scrolls in short windows.
+- Fixed: voice-overs were silent when the Mac's default input was a virtual cable.
+
+## 0.4 and earlier
+
+- The editor itself: timeline, keyframes, transitions, effects, filters, colour, masks, green screen and speed curves.
+- AI tools that run on the Mac: captions, editing by text, removing pauses and mistakes, background removal, reframing, beat sync, voice cleaning, and an assistant that uses Claude.
+- Hardware export to H.264 and HEVC.
