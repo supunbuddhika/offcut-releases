@@ -2,6 +2,16 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.10.0 beta, 2026-12-23
+
+- **3D camera** (C): a camera on the timeline that moves past your clips. Drag the picture to move it, Shift-drag to orbit, scroll to go closer. Its place, orbit, turn, zoom, focus and shake can all have keyframes.
+- **3D clips**: Place in 3D gives videos, photos, text and shapes a depth and a tilt. Nearer clips cover farther ones. Adding the first camera turns this on for everything beneath it except captions.
+- **11 ready-made moves**, such as push in, orbit, swoop and dolly zoom, each subtle, normal or strong.
+- **Focus blur**: what is nearer or farther than the focus goes soft. Focus on… sharpens the clip you click.
+- **Spread in depth** places tracks one behind the other without changing the picture, and **Fill the view** enlarges the background until its edges stay out of sight.
+- A transition between two cameras is one smooth flight.
+- The assistant can add camera moves too.
+
 ## 0.9.0 beta, 2026-12-23
 
 - **Shapes**: a new shelf with rectangles, circles, polygons, stars, hearts, speech bubbles, frames, lines and arrows. Drag on the picture to draw one, or click to place it. Shortcuts: U for a rectangle, O for a circle.

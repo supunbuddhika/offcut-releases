@@ -3,6 +3,25 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.10.0</title>
+            <pubDate>Wed, 23 Dec 2026 17:50:37 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.10.0</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **3D camera** (C): a camera on the timeline that moves past your clips. Drag the picture to move it, Shift-drag to orbit, scroll to go closer. Its place, orbit, turn, zoom, focus and shake can all have keyframes.
+- **3D clips**: Place in 3D gives videos, photos, text and shapes a depth and a tilt. Nearer clips cover farther ones. Adding the first camera turns this on for everything beneath it except captions.
+- **11 ready-made moves**, such as push in, orbit, swoop and dolly zoom, each subtle, normal or strong.
+- **Focus blur**: what is nearer or farther than the focus goes soft. Focus on… sharpens the clip you click.
+- **Spread in depth** places tracks one behind the other without changing the picture, and **Fill the view** enlarges the background until its edges stay out of sight.
+- A transition between two cameras is one smooth flight.
+- The assistant can add camera moves too.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.0/OffCut-0.10.0.dmg" length="11210842" type="application/octet-stream" sparkle:edSignature="tqlRtmIORoIGnCbH39fUmW4qhRYzTZLAjffgcyH7QB5o6rTXqyhF3womWRQ73kpMm2yHAF1+TAjpawy4L+58Dg=="/>
+        </item>
+        <item>
             <title>0.9.0</title>
             <pubDate>Wed, 23 Dec 2026 15:25:39 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -34,22 +53,6 @@
 - When Jamendo has nothing for a search, OffCut tries Openverse by itself.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.3/OffCut-0.8.3.dmg" length="11009752" type="application/octet-stream" sparkle:edSignature="hpFjq93b2qyb6fn7W/EVlezYl2o5Gd62mGYDTpJaM8pMpwy5fdG+WPn1dwjciTZw+K3HFDt4GgmQnOBX99ZrDw=="/>
-        </item>
-        <item>
-            <title>0.8.2</title>
-            <pubDate>Wed, 23 Dec 2026 14:26:34 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.8.2</sparkle:version>
-            <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- Fixed: text from other apps could not be pasted into OffCut, such as keys in Settings. The key fields also have a Paste button now.
-- Fixed: Copy credits said it had copied, but nothing reached the clipboard.
-- Fixed: Cmd+V did not paste clips on the timeline.
-- Settings: labels are on a line of their own, above what they are for.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.8.2/OffCut-0.8.2.dmg" length="11003906" type="application/octet-stream" sparkle:edSignature="SvJFzpEUfascR1AgN6ZrVnUI2BB9MCumUcMtdti1vZZ/sBd+LUoPeVBlhMhPvicMYpmgevowy7zph4DbQ3CmAw=="/>
         </item>
     </channel>
 </rss>
