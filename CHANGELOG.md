@@ -2,6 +2,15 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.8.0 beta, 2026-12-23
+
+- **Music**: search free songs, listen first, and add them with one click. Works without an account for about 10 new searches a day; a free Jamendo key removes that limit and leaves out songs that YouTube claims.
+- **Licences and credits**: every download keeps a record of its licence, and Copy credits gives you the text for your video's description.
+- **Claimed songs**: mark a song YouTube has claimed, and OffCut warns you before you use it again. Swap a song for another in the same place, with the same volume and fades.
+- **Stock**: free photos and videos from Pixabay, with a free key of your own.
+- **Settings** (Cmd+,): Claude sign-in and model, keys for the free libraries, microphone, previews and updates. Keys are kept in the macOS keychain.
+- The start screen lets the desktop shine through a little.
+
 ## 0.7.1 beta, 2026-12-23
 
 - Fixed: the Dock showed another icon while OffCut was open.
