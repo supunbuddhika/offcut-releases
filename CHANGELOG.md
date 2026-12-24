@@ -2,6 +2,15 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.11.0 beta, 2026-12-24
+
+- **Groups** (Cmd+G): join clips to move, turn, resize, fade and animate them as one, in 2D and 3D. A group has its own bar on the timeline with its own keyframes and ready-made moves. Moving, trimming, splitting, copying or deleting the bar does the same to everything inside. Double-click a clip in the picture to change it alone. Groups can hold groups.
+- **Ungroup** (Shift+Cmd+G) leaves every clip where it is at that moment.
+- Camera: **Follow…** keeps it turned to the clip or group you click, however that and the camera move. Right and Up then set how far off the middle it stays.
+- Focus on… goes on with the next part when the clip it is on gets split.
+- Changed: **Combine** is now Option+G and **Take apart** Option+Shift+G, because Cmd+G is for groups.
+- Projects saved with this version do not open in older ones.
+
 ## 0.10.2 beta, 2026-12-24
 
 - Fixed: text broke into more lines as it came closer in 3D or was made larger. Its lines now stay as they are at 100% size. Captions still wrap to fit the picture.

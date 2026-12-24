@@ -3,6 +3,24 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.11.0</title>
+            <pubDate>Thu, 24 Dec 2026 20:18:17 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.11.0</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **Groups** (Cmd+G): join clips to move, turn, resize, fade and animate them as one, in 2D and 3D. A group has its own bar on the timeline with its own keyframes and ready-made moves. Moving, trimming, splitting, copying or deleting the bar does the same to everything inside. Double-click a clip in the picture to change it alone. Groups can hold groups.
+- **Ungroup** (Shift+Cmd+G) leaves every clip where it is at that moment.
+- Camera: **Follow…** keeps it turned to the clip or group you click, however that and the camera move. Right and Up then set how far off the middle it stays.
+- Focus on… goes on with the next part when the clip it is on gets split.
+- Changed: **Combine** is now Option+G and **Take apart** Option+Shift+G, because Cmd+G is for groups.
+- Projects saved with this version do not open in older ones.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.11.0/OffCut-0.11.0.dmg" length="11342083" type="application/octet-stream" sparkle:edSignature="NOnmXRRSNVW0R+mYh/O/fb4lJsHBnbPDN2jnQfX7ZQ6G2XE3XGtod9OtWga4CJZpkCjUotyw/Ogunb2qQwKKBQ=="/>
+        </item>
+        <item>
             <title>0.10.2</title>
             <pubDate>Thu, 24 Dec 2026 05:47:44 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -34,25 +52,6 @@
 - Fixed: the scroll bar of the settings could cover the keyframe buttons, so clicks missed them.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.1/OffCut-0.10.1.dmg" length="11247339" type="application/octet-stream" sparkle:edSignature="CCtugoSbQ3ACJX1aKeYIKT9HLOYCFD4EPoWUmqQHebbDvfT7vVwT+A+AMLtKP6YDXJCj6dB/wtlBqT4RD7JpAw=="/>
-        </item>
-        <item>
-            <title>0.10.0</title>
-            <pubDate>Wed, 23 Dec 2026 17:50:37 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.10.0</sparkle:version>
-            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- **3D camera** (C): a camera on the timeline that moves past your clips. Drag the picture to move it, Shift-drag to orbit, scroll to go closer. Its place, orbit, turn, zoom, focus and shake can all have keyframes.
-- **3D clips**: Place in 3D gives videos, photos, text and shapes a depth and a tilt. Nearer clips cover farther ones. Adding the first camera turns this on for everything beneath it except captions.
-- **11 ready-made moves**, such as push in, orbit, swoop and dolly zoom, each subtle, normal or strong.
-- **Focus blur**: what is nearer or farther than the focus goes soft. Focus on… sharpens the clip you click.
-- **Spread in depth** places tracks one behind the other without changing the picture, and **Fill the view** enlarges the background until its edges stay out of sight.
-- A transition between two cameras is one smooth flight.
-- The assistant can add camera moves too.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.0/OffCut-0.10.0.dmg" length="11210842" type="application/octet-stream" sparkle:edSignature="tqlRtmIORoIGnCbH39fUmW4qhRYzTZLAjffgcyH7QB5o6rTXqyhF3womWRQ73kpMm2yHAF1+TAjpawy4L+58Dg=="/>
         </item>
     </channel>
 </rss>
