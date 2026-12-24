@@ -3,6 +3,25 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.10.2</title>
+            <pubDate>Thu, 24 Dec 2026 05:47:44 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.10.2</sparkle:version>
+            <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- Fixed: text broke into more lines as it came closer in 3D or was made larger. Its lines now stay as they are at 100% size. Captions still wrap to fit the picture.
+- Fixed: very large text was drawn smaller than its size said.
+- **Keep its size at any depth** now belongs to each clip and also holds between keyframes and in the 3D view.
+- **Ready-made 3D moves** for clips: Fly to me, Fly away, Fly in, Tumble in, Flip in, Spin and Swing.
+- Two buttons beneath a 3D clip in the picture: drag them to change its depth, or to tilt and turn it.
+- Camera: **Go to…** puts it in front of the clip you click, and **Look at…** turns it to that clip.
+- **Focus on…** now stays on the clip you click, wherever it and the camera go.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.2/OffCut-0.10.2.dmg" length="11258030" type="application/octet-stream" sparkle:edSignature="HQH9nGo6t8hwy9a/bDXoIgycjZ6XPjbZDRteyVZ5mkqKAKpYQACq47e4MwLu29Ogx6jk43Zyy039Dggnyz8LBw=="/>
+        </item>
+        <item>
             <title>0.10.1</title>
             <pubDate>Wed, 23 Dec 2026 21:18:23 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -34,25 +53,6 @@
 - The assistant can add camera moves too.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.0/OffCut-0.10.0.dmg" length="11210842" type="application/octet-stream" sparkle:edSignature="tqlRtmIORoIGnCbH39fUmW4qhRYzTZLAjffgcyH7QB5o6rTXqyhF3womWRQ73kpMm2yHAF1+TAjpawy4L+58Dg=="/>
-        </item>
-        <item>
-            <title>0.9.0</title>
-            <pubDate>Wed, 23 Dec 2026 15:25:39 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.9.0</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- **Shapes**: a new shelf with rectangles, circles, polygons, stars, hearts, speech bubbles, frames, lines and arrows. Drag on the picture to draw one, or click to place it. Shortcuts: U for a rectangle, O for a circle.
-- **Pen** (D): click for corners, press and drag for curves. Click the first point to close the path, or press Return to leave it open.
-- **Change points**: double-click a path to move, add, bend or remove its points. Any shape can be turned into a path.
-- **Animation**: size, roundness, line thickness and the drawn part of a line can all have keyframes. So can the path itself, which then changes from one form to the next.
-- **Draw itself**: a line appears as if someone were drawing it, arrowhead first.
-- Fills can fade between two colours, and lines can be dashed or dotted.
-- Fixed: macOS could ask for the keychain on every Pixabay search. A key is now read once each time OffCut is opened.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.9.0/OffCut-0.9.0.dmg" length="11164027" type="application/octet-stream" sparkle:edSignature="mVt45K97TmJmLeUSCnL1Dj0TI3nzs2wlpyP/EyYSrEDX9jYLgwM9YD31DDXLrieV4HmYcCmeFFNapxuJn8/JCg=="/>
         </item>
     </channel>
 </rss>

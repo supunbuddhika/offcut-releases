@@ -2,6 +2,16 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.10.2 beta, 2026-12-24
+
+- Fixed: text broke into more lines as it came closer in 3D or was made larger. Its lines now stay as they are at 100% size. Captions still wrap to fit the picture.
+- Fixed: very large text was drawn smaller than its size said.
+- **Keep its size at any depth** now belongs to each clip and also holds between keyframes and in the 3D view.
+- **Ready-made 3D moves** for clips: Fly to me, Fly away, Fly in, Tumble in, Flip in, Spin and Swing.
+- Two buttons beneath a 3D clip in the picture: drag them to change its depth, or to tilt and turn it.
+- Camera: **Go to…** puts it in front of the clip you click, and **Look at…** turns it to that clip.
+- **Focus on…** now stays on the clip you click, wherever it and the camera go.
+
 ## 0.10.1 beta, 2026-12-23
 
 - **3D view** (M): the camera, what it sees, its path and the clips in 3D, from above or from the side, with the picture in a corner. Drag the camera to place it, its arrow to turn it, and clips to move them. Click a keyframe on the path to go there.
