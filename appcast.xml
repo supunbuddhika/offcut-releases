@@ -3,6 +3,23 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.12.0</title>
+            <pubDate>Thu, 24 Dec 2026 22:45:17 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.12.0</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **Motion blur** for everything that moves by keyframes, animations, groups or the 3D camera. Set it for one clip under Position and size, for a camera, or for all clips in the project settings. 100% looks like film.
+- **Lights** (L) for clips in 3D: a lamp, a spotlight or the sun, with colour, strength, reach and soft shadows. Drag a lamp in the picture or in the 3D view, or let a light point at the clip you click. The first light also spreads flat clips in depth, so that shadows have something to fall on. Each clip can ignore lights or throw no shadow.
+- **More keyframes**: effect amounts, colour wheels, curves, single colours, filter strength, green screen, round masks, text size, tracking, line height and outline, and the colours of texts and shapes.
+- Changed: the effect that was called Motion blur is now **Speed streaks**.
+- Projects saved with this version do not open in older ones.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.12.0/OffCut-0.12.0.dmg" length="11399583" type="application/octet-stream" sparkle:edSignature="50U04UW18du6tbjAHYnMYtwBpBBVOx8hd1UKCRFmlOUlwnmL/TZtuvD3mO/26IDBThByAASIp7+GX08rJ0phCQ=="/>
+        </item>
+        <item>
             <title>0.11.0</title>
             <pubDate>Thu, 24 Dec 2026 20:18:17 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -38,20 +55,6 @@
 - **Focus on…** now stays on the clip you click, wherever it and the camera go.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.2/OffCut-0.10.2.dmg" length="11258030" type="application/octet-stream" sparkle:edSignature="HQH9nGo6t8hwy9a/bDXoIgycjZ6XPjbZDRteyVZ5mkqKAKpYQACq47e4MwLu29Ogx6jk43Zyy039Dggnyz8LBw=="/>
-        </item>
-        <item>
-            <title>0.10.1</title>
-            <pubDate>Wed, 23 Dec 2026 21:18:23 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.10.1</sparkle:version>
-            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- **3D view** (M): the camera, what it sees, its path and the clips in 3D, from above or from the side, with the picture in a corner. Drag the camera to place it, its arrow to turn it, and clips to move them. Click a keyframe on the path to go there.
-- Fixed: the scroll bar of the settings could cover the keyframe buttons, so clicks missed them.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.1/OffCut-0.10.1.dmg" length="11247339" type="application/octet-stream" sparkle:edSignature="CCtugoSbQ3ACJX1aKeYIKT9HLOYCFD4EPoWUmqQHebbDvfT7vVwT+A+AMLtKP6YDXJCj6dB/wtlBqT4RD7JpAw=="/>
         </item>
     </channel>
 </rss>

@@ -2,6 +2,14 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.12.0 beta, 2026-12-24
+
+- **Motion blur** for everything that moves by keyframes, animations, groups or the 3D camera. Set it for one clip under Position and size, for a camera, or for all clips in the project settings. 100% looks like film.
+- **Lights** (L) for clips in 3D: a lamp, a spotlight or the sun, with colour, strength, reach and soft shadows. Drag a lamp in the picture or in the 3D view, or let a light point at the clip you click. The first light also spreads flat clips in depth, so that shadows have something to fall on. Each clip can ignore lights or throw no shadow.
+- **More keyframes**: effect amounts, colour wheels, curves, single colours, filter strength, green screen, round masks, text size, tracking, line height and outline, and the colours of texts and shapes.
+- Changed: the effect that was called Motion blur is now **Speed streaks**.
+- Projects saved with this version do not open in older ones.
+
 ## 0.11.0 beta, 2026-12-24
 
 - **Groups** (Cmd+G): join clips to move, turn, resize, fade and animate them as one, in 2D and 3D. A group has its own bar on the timeline with its own keyframes and ready-made moves. Moving, trimming, splitting, copying or deleting the bar does the same to everything inside. Double-click a clip in the picture to change it alone. Groups can hold groups.
