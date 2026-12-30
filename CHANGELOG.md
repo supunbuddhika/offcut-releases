@@ -2,6 +2,10 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.14.1 beta, 2026-12-30
+
+- **New colour picker**, smaller and in one style everywhere: a colour field, a hue bar, Hex, RGB or HSL, and saved colours that every project shares. Right-click a saved colour to remove it.
+
 ## 0.14.0 beta, 2026-12-30
 
 - **Record screen or camera** (Option+R): a whole screen or one window, a camera, your voice and what the Mac plays, all at once. OffCut itself stays out of the picture. Everything lands at the playhead, starting at the same moment, with the camera small in the corner above the screen.

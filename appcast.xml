@@ -3,6 +3,19 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.14.1</title>
+            <pubDate>Wed, 30 Dec 2026 13:47:14 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.14.1</sparkle:version>
+            <sparkle:shortVersionString>0.14.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **New colour picker**, smaller and in one style everywhere: a colour field, a hue bar, Hex, RGB or HSL, and saved colours that every project shares. Right-click a saved colour to remove it.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.14.1/OffCut-0.14.1.dmg" length="11775974" type="application/octet-stream" sparkle:edSignature="XIP9xiThja9xq/aPeVH6I+EugnpGd/AESLqJq8Bl3BkQGk1EXfBi0koMH/CQ84yXcLLXWVcT2QOJFTwHIshbDg=="/>
+        </item>
+        <item>
             <title>0.14.0</title>
             <pubDate>Wed, 30 Dec 2026 10:24:13 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
