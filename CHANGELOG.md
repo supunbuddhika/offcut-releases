@@ -2,6 +2,31 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.14.0 beta, 2026-12-30
+
+- **Record screen or camera** (Option+R): a whole screen or one window, a camera, your voice and what the Mac plays, all at once. OffCut itself stays out of the picture. Everything lands at the playhead, starting at the same moment, with the camera small in the corner above the screen.
+- **Text to read from** while you record, in a small window above all others, with its own speed and letter size.
+- **Retouch faces**: smooth skin, brighten, slimmer, chin, eyes and nose, for the two largest faces in a video or photo. Every slider can have keyframes.
+- **Erase something** from a video: drag a box around it. What was behind it is taken from moments when it could be seen.
+- **Join cameras**: select videos of the same moment and their sound lines them up into one clip. Then press 1, 2, 3… or click a camera to cut to it at the playhead.
+- **Lottie** files (.json and .lottie) work like GIFs. Text inside them is not drawn.
+- **Paste settings** (Option+V): give other clips the look, effects or animation of the clip you copied, all of it or some parts.
+- **Markers** (Shift+M) on the timeline. Clips snap to them.
+- **Outline** around cut-out people and things.
+- More **blend modes**, and **curved text**.
+- **Sounds cross over** at transitions, and music can give way while someone speaks.
+- Projects saved with this version do not open in older ones.
+
+## 0.13.0 beta, 2026-12-30
+
+- **Borders** for pictures and videos: thickness, colour and opacity, inside, on or outside the edge. With a mask, the border follows the mask. Find it under Position and size.
+- **Round corners** for pictures and videos, all together or each by itself.
+- Shapes: the border can run inside, on or outside the edge, and rectangles can have four different corners.
+- Border thickness, colour, opacity and corners can have keyframes.
+- **Memes**: a new section with freely licensed meme pictures from Wikimedia Commons. Many famous memes are not free and are missing there; import those yourself. Each picture shows its licence, and Copy credits collects the ones that must be named.
+- **Drag onto the picture**: memes, Pixabay photos and videos, and your own media can be dropped where you want them. Memes and Pixabay results can also be dropped on the timeline.
+- Projects saved with this version do not open in older ones.
+
 ## 0.12.0 beta, 2026-12-24
 
 - **Motion blur** for everything that moves by keyframes, animations, groups or the 3D camera. Set it for one clip under Position and size, for a camera, or for all clips in the project settings. 100% looks like film.

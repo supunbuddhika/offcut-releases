@@ -3,6 +3,30 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.14.0</title>
+            <pubDate>Wed, 30 Dec 2026 10:24:13 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.14.0</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **Record screen or camera** (Option+R): a whole screen or one window, a camera, your voice and what the Mac plays, all at once. OffCut itself stays out of the picture. Everything lands at the playhead, starting at the same moment, with the camera small in the corner above the screen.
+- **Text to read from** while you record, in a small window above all others, with its own speed and letter size.
+- **Retouch faces**: smooth skin, brighten, slimmer, chin, eyes and nose, for the two largest faces in a video or photo. Every slider can have keyframes.
+- **Erase something** from a video: drag a box around it. What was behind it is taken from moments when it could be seen.
+- **Join cameras**: select videos of the same moment and their sound lines them up into one clip. Then press 1, 2, 3… or click a camera to cut to it at the playhead.
+- **Lottie** files (.json and .lottie) work like GIFs. Text inside them is not drawn.
+- **Paste settings** (Option+V): give other clips the look, effects or animation of the clip you copied, all of it or some parts.
+- **Markers** (Shift+M) on the timeline. Clips snap to them.
+- **Outline** around cut-out people and things.
+- More **blend modes**, and **curved text**.
+- **Sounds cross over** at transitions, and music can give way while someone speaks.
+- Projects saved with this version do not open in older ones.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.14.0/OffCut-0.14.0.dmg" length="11794655" type="application/octet-stream" sparkle:edSignature="9w4XXNJszZJyLpH51bJFsdbON8VXz639QouTQ8EJRiyum63n28zXBbwmWNzSHSpXRX/ua9bWOQBqTP3jQpGWDw=="/>
+        </item>
+        <item>
             <title>0.12.0</title>
             <pubDate>Thu, 24 Dec 2026 22:45:17 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -18,43 +42,6 @@
 - Projects saved with this version do not open in older ones.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.12.0/OffCut-0.12.0.dmg" length="11399583" type="application/octet-stream" sparkle:edSignature="50U04UW18du6tbjAHYnMYtwBpBBVOx8hd1UKCRFmlOUlwnmL/TZtuvD3mO/26IDBThByAASIp7+GX08rJ0phCQ=="/>
-        </item>
-        <item>
-            <title>0.11.0</title>
-            <pubDate>Thu, 24 Dec 2026 20:18:17 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.11.0</sparkle:version>
-            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- **Groups** (Cmd+G): join clips to move, turn, resize, fade and animate them as one, in 2D and 3D. A group has its own bar on the timeline with its own keyframes and ready-made moves. Moving, trimming, splitting, copying or deleting the bar does the same to everything inside. Double-click a clip in the picture to change it alone. Groups can hold groups.
-- **Ungroup** (Shift+Cmd+G) leaves every clip where it is at that moment.
-- Camera: **Follow…** keeps it turned to the clip or group you click, however that and the camera move. Right and Up then set how far off the middle it stays.
-- Focus on… goes on with the next part when the clip it is on gets split.
-- Changed: **Combine** is now Option+G and **Take apart** Option+Shift+G, because Cmd+G is for groups.
-- Projects saved with this version do not open in older ones.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.11.0/OffCut-0.11.0.dmg" length="11342083" type="application/octet-stream" sparkle:edSignature="NOnmXRRSNVW0R+mYh/O/fb4lJsHBnbPDN2jnQfX7ZQ6G2XE3XGtod9OtWga4CJZpkCjUotyw/Ogunb2qQwKKBQ=="/>
-        </item>
-        <item>
-            <title>0.10.2</title>
-            <pubDate>Thu, 24 Dec 2026 05:47:44 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.10.2</sparkle:version>
-            <sparkle:shortVersionString>0.10.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- Fixed: text broke into more lines as it came closer in 3D or was made larger. Its lines now stay as they are at 100% size. Captions still wrap to fit the picture.
-- Fixed: very large text was drawn smaller than its size said.
-- **Keep its size at any depth** now belongs to each clip and also holds between keyframes and in the 3D view.
-- **Ready-made 3D moves** for clips: Fly to me, Fly away, Fly in, Tumble in, Flip in, Spin and Swing.
-- Two buttons beneath a 3D clip in the picture: drag them to change its depth, or to tilt and turn it.
-- Camera: **Go to…** puts it in front of the clip you click, and **Look at…** turns it to that clip.
-- **Focus on…** now stays on the clip you click, wherever it and the camera go.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.10.2/OffCut-0.10.2.dmg" length="11258030" type="application/octet-stream" sparkle:edSignature="HQH9nGo6t8hwy9a/bDXoIgycjZ6XPjbZDRteyVZ5mkqKAKpYQACq47e4MwLu29Ogx6jk43Zyy039Dggnyz8LBw=="/>
         </item>
     </channel>
 </rss>
