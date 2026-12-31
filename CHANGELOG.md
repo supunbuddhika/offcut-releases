@@ -2,6 +2,12 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.14.3 beta, 2026-12-31
+
+- **MKV files open much faster** when macOS can play the video inside: it is copied as it is, with no loss of quality. That takes seconds, or about a minute for each hour of film if the sound has to be converted. A fast preview is then made in the background for smooth scrubbing. Other files are converted as before.
+- Fast previews of long films take much less space, and files that the open project uses are never cleaned up.
+- If a converted copy was deleted, it is made again instead of showing the file as missing.
+
 ## 0.14.2 beta, 2026-12-31
 
 - **Converting files** such as MKV and WebM now shows the percentage and the time left, whichever panel is open, with a button to stop it. Several files are converted one after the other.

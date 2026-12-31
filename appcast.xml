@@ -3,6 +3,21 @@
     <channel>
         <title>OffCut</title>
         <item>
+            <title>0.14.3</title>
+            <pubDate>Thu, 31 Dec 2026 06:43:38 +0530</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>0.14.3</sparkle:version>
+            <sparkle:shortVersionString>0.14.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+- **MKV files open much faster** when macOS can play the video inside: it is copied as it is, with no loss of quality. That takes seconds, or about a minute for each hour of film if the sound has to be converted. A fast preview is then made in the background for smooth scrubbing. Other files are converted as before.
+- Fast previews of long films take much less space, and files that the open project uses are never cleaned up.
+- If a converted copy was deleted, it is made again instead of showing the file as missing.
+]]></description>
+            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.14.3/OffCut-0.14.3.dmg" length="11807807" type="application/octet-stream" sparkle:edSignature="KfRqyQe/+4lUfXPwDzVzSdrpm9CSq11zV2tNGIKbhdDoLZWiDpCP10TdL7nf3RnfGz2+cKQvAI2vQK3jcPh5BQ=="/>
+        </item>
+        <item>
             <title>0.14.2</title>
             <pubDate>Thu, 31 Dec 2026 06:20:56 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -27,30 +42,6 @@
 - **New colour picker**, smaller and in one style everywhere: a colour field, a hue bar, Hex, RGB or HSL, and saved colours that every project shares. Right-click a saved colour to remove it.
 ]]></description>
             <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.14.1/OffCut-0.14.1.dmg" length="11775974" type="application/octet-stream" sparkle:edSignature="XIP9xiThja9xq/aPeVH6I+EugnpGd/AESLqJq8Bl3BkQGk1EXfBi0koMH/CQ84yXcLLXWVcT2QOJFTwHIshbDg=="/>
-        </item>
-        <item>
-            <title>0.14.0</title>
-            <pubDate>Wed, 30 Dec 2026 10:24:13 +0530</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>0.14.0</sparkle:version>
-            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[
-- **Record screen or camera** (Option+R): a whole screen or one window, a camera, your voice and what the Mac plays, all at once. OffCut itself stays out of the picture. Everything lands at the playhead, starting at the same moment, with the camera small in the corner above the screen.
-- **Text to read from** while you record, in a small window above all others, with its own speed and letter size.
-- **Retouch faces**: smooth skin, brighten, slimmer, chin, eyes and nose, for the two largest faces in a video or photo. Every slider can have keyframes.
-- **Erase something** from a video: drag a box around it. What was behind it is taken from moments when it could be seen.
-- **Join cameras**: select videos of the same moment and their sound lines them up into one clip. Then press 1, 2, 3… or click a camera to cut to it at the playhead.
-- **Lottie** files (.json and .lottie) work like GIFs. Text inside them is not drawn.
-- **Paste settings** (Option+V): give other clips the look, effects or animation of the clip you copied, all of it or some parts.
-- **Markers** (Shift+M) on the timeline. Clips snap to them.
-- **Outline** around cut-out people and things.
-- More **blend modes**, and **curved text**.
-- **Sounds cross over** at transitions, and music can give way while someone speaks.
-- Projects saved with this version do not open in older ones.
-]]></description>
-            <enclosure url="https://github.com/supunbuddhika/offcut-releases/releases/download/v0.14.0/OffCut-0.14.0.dmg" length="11794655" type="application/octet-stream" sparkle:edSignature="9w4XXNJszZJyLpH51bJFsdbON8VXz639QouTQ8EJRiyum63n28zXBbwmWNzSHSpXRX/ua9bWOQBqTP3jQpGWDw=="/>
         </item>
     </channel>
 </rss>
