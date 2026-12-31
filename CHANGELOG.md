@@ -2,6 +2,10 @@
 
 What changed in each version of OffCut. Versions before 1.0 are betas.
 
+## 0.14.2 beta, 2026-12-31
+
+- **Converting files** such as MKV and WebM now shows the percentage and the time left, whichever panel is open, with a button to stop it. Several files are converted one after the other.
+
 ## 0.14.1 beta, 2026-12-30
 
 - **New colour picker**, smaller and in one style everywhere: a colour field, a hue bar, Hex, RGB or HSL, and saved colours that every project shares. Right-click a saved colour to remove it.
